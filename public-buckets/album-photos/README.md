@@ -39,8 +39,8 @@ apps/website/lib/constants/photo_album.dart
 - **撮影チーム（公式写真）の確認が済んだものだけ**を使う。顔が大きく写る写真は特に。
 - 参加者が写る写真は、掲載を望まない旨の連絡を受けていないかをあわせて確認する。
 - PC の画面が読める写真は避ける。
-- 元写真は撮影チームの公式アルバムから取る。ライセンスは CC BY-NC 4.0（クレジット: FlutterKaigi）。
-  アルバムの共有リンクは公開前の情報なので、このリポジトリには書かない。
+- 元写真は撮影チームの公式アルバムから取る（公開用のリンクは `apps/website/lib/constants/photo_album.dart` の
+  `photoAlbumUrl`）。ライセンスは CC BY-NC 4.0（クレジット: FlutterKaigi）。
 
 ## ディレクトリ
 

@@ -3,16 +3,14 @@ import 'event_info.dart';
 // 公式写真アルバムの告知（トップの写真ゾーン `PhotoAlbumHero`）に載せるデータ層。
 // UI のラベルは `strings.dart` 側に置く。
 
-/// 公式写真アルバムの公開 URL。
+/// 公式写真アルバム（Google フォト）の公開 URL。トップの写真ゾーンの CTA の行き先。
 ///
-/// アルバムの公開前は空のままにしておく。このリポジトリも PR プレビューも一般公開なので、
-/// 公開前の共有 URL をソースに書かない。空のあいだ `PhotoAlbumHero` は「近日公開」の
-/// 無効ボタンを出す。
-///
-/// 公開日の作業:
-/// - 下の `defaultValue` に公開用アルバムの URL を入れる、または
-/// - デプロイ / プレビューのビルドに `--dart-define=PHOTO_ALBUM_URL=...` を渡す。
-const photoAlbumUrl = String.fromEnvironment('PHOTO_ALBUM_URL', defaultValue: '');
+/// ビルドに `--dart-define=PHOTO_ALBUM_URL=...` を渡すと上書きできる。空文字にすると、
+/// `PhotoAlbumHero` は「近日公開」の無効ボタンを出す（URL が決まる前の表示）。
+const photoAlbumUrl = String.fromEnvironment(
+  'PHOTO_ALBUM_URL',
+  defaultValue: 'https://photos.app.goo.gl/TCFHwvW955zQnCRf6',
+);
 
 /// 散らして並べる写真 1 枚。
 ///

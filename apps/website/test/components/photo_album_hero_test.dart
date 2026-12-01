@@ -26,6 +26,15 @@ void main() {
       expect(html, contains('docs.google.com/forms'));
       expect(html, contains('全体アンケートのお願い'));
     });
+
+    test('defaults to the official album URL, so a plain build shows the CTA instead of the pill', () async {
+      final html = await _render(const PhotoAlbumHero());
+
+      expect(photoAlbumUrl, startsWith('https://'));
+      expect(html, contains('href="$photoAlbumUrl"'));
+      expect(html, contains('アルバムを見る'));
+      expect(html, isNot(contains('近日公開')));
+    });
   });
 
   group('PhotoAlbumHero before release', () {
