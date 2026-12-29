@@ -390,7 +390,7 @@ class Strings {
   };
 
   static const footerContactUrl =
-      'https://docs.google.com/forms/d/e/1FAIpQLSdXjVagTv38Co0A0nwjm5V3k5V3FZZCsB7F-wFQbJxonp5pFg/viewform?usp=publish-editor';
+      'https://docs.google.com/forms/d/e/1FAIpQLSd1es_3uhzxwW7qANKSRQf3ZSrs6BS5vPuKBiaFEH6IKwH6Sw/viewform';
 
   String get footerRepository => 'Repository';
 
